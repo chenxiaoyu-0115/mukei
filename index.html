@@ -1,0 +1,634 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>香椎宮 新嘗祭｜デジタルアーカイブ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ===== 上部ナビ（サイトマップ対応） ===== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <nav aria-label="主なナビゲーション">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#what">概要（What）</a></li>
+          <li><a href="#who">関係者（Who）</a></li>
+          <li><a href="#when">開催情報（When）</a></li>
+          <li><a href="#where">祭場（Where）</a></li>
+          <li><a href="#why">意義（Why）</a></li>
+          <li><a href="#how">儀式と記録（How）</a></li>
+          <li><a href="#howmuch">経済・運営（How much）</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" aria-label="メニューを開く" onclick="toggleDrawer()">メニュー</button>
+    </div>
+  </header>
+  
+
+  <!-- モバイルドロワー -->
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <strong>メニュー</strong>
+    <ul>
+      <li><a href="#home" onclick="toggleDrawer(false)">Home</a></li>
+      <li><a href="#what" onclick="toggleDrawer(false)">概要（What）</a></li>
+      <li><a href="#who" onclick="toggleDrawer(false)">関係者（Who）</a></li>
+      <li><a href="#when" onclick="toggleDrawer(false)">開催情報（When）</a></li>
+      <li><a href="#where" onclick="toggleDrawer(false)">祭場（Where）</a></li>
+      <li><a href="#why" onclick="toggleDrawer(false)">意義（Why）</a></li>
+      <li><a href="#how" onclick="toggleDrawer(false)">儀式と記録（How）</a></li>
+      <li><a href="#howmuch" onclick="toggleDrawer(false)">経済・運営（How much）</a></li>
+    </ul>
+  </aside>
+
+  <!-- ===== トップ（Home） ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>香椎宮 新嘗祭 — 祈りと感謝の儀</h1>
+      <p>五穀豊穣に感謝を捧げ、来る年の平安を祈る伝統祭礼。地域と神、人と自然をむすぶ祈りの記録。</p>
+      <a class="cta" href="#what">祭の概要へ</a>
+    </div>
+  </section>
+
+  <main>
+<!-- ===== 概要（What） ===== -->
+<section id="what" class="container reveal">
+  <h2 class="section-title">祭の概要（What）</h2>
+  <p>
+    新嘗祭（にいなめさい）は、毎年11月下旬に行われる日本の伝統的な祭礼で、
+    その年の収穫の恵みに感謝し、新穀を神に供える重要な神事です。起源は宮中祭祀に遡り、
+    現在では皇室をはじめ、全国の神社や地域でも広く執り行われています。
+  </p>
+  <p>
+    新嘗祭は五穀豊穣を祈願する農耕儀礼であり、日本の自然観や神道的価値観を象徴する
+    無形文化遺産とも言える行事です。儀式では、神職や巫女が伝統作法に則り、
+    精進された新米や酒、供物を神前に捧げ、祝詞（のりと）を奏上します。
+  </p>
+  <p>
+    また、地域によっては舞楽・神楽などの芸能が奉奏され、神々への感謝と喜びを表現します。
+    それぞれの土地に伝承されてきた様式の違いは、文化の多様性を示す貴重な証しです。
+  </p>
+  <p>
+    近年は高齢化や後継者不足により、伝統行事の継承が難しくなる中で、
+    写真・映像・音声・文書に加え、3Dモデルや口述記録などを活用した
+    デジタルアーカイブ化が進められています。
+  </p>
+  <p>
+    新嘗祭は単なる収穫祭ではなく、日本の精神文化・食文化・地域文化が凝縮された営みであり、
+    後世に正確に伝える価値のある豊かな文化遺産です。
+  </p>
+</section>
+
+
+<!-- ===== What 下方：4图并排 + LightBox ===== -->
+<section class="container reveal">
+  <div class="what-thumbs">
+    <a class="what-thumb" href="#" data-full="image/6.jpg" aria-label="LightBox Sample 1">
+      <img src="image/1.jpg" alt="LightBox Sample 1">
+    </a>
+    <a class="what-thumb" href="#" data-full="image/6.jpg" aria-label="LightBox Sample 2">
+      <img src="image/2.jpg" alt="LightBox Sample 2">
+    </a>
+    <a class="what-thumb" href="#" data-full="image/6.jpg" aria-label="LightBox Sample 3">
+      <img src="image/3.jpg" alt="LightBox Sample 3">
+    </a>
+    <a class="what-thumb" href="#" data-full="image/6.jpg" aria-label="LightBox Sample 4">
+      <img src="image/4.jpg" alt="LightBox Sample 4">
+    </a>
+  </div>
+</section>
+
+
+<!-- LightBox对话框（通用，整站可复用） -->
+<!-- 极简 LightBox（无文字/无按钮/无黑边） -->
+<dialog id="lb-what" class="barebox" onclick="this.close()">
+  <img id="lb-what-img" alt="拡大画像" src="" />
+</dialog>
+
+
+
+    <!-- ===== 関係者と役割（Who） ===== -->
+<section id="who" class="container reveal">
+  <h2 class="section-title">関係者・主催者・参加者の役割（Who）</h2>
+  <p class="section-lead">
+    新嘗祭には、多くの関係者がそれぞれの立場と役割を担い、厳粛かつ格式ある儀式が執り行われます。
+    主催は香椎宮のような神社や宮中であり、古来より皇室の重要な祭祀とされてきました。
+  </p>
+
+  <!-- 上排：主催者・神職 / 皇族・天皇 -->
+  <div class="grid-2">
+    <div class="card roomy">
+      <h3>主催者・神職</h3>
+      <p>
+        神社における新嘗祭では、宮司や神職が中心となり、祭典全体の進行を司ります。
+        祭壇の設営、神具や供物の準備、祝詞の奏上などが彼らの主な任務です。
+        伝統的な装束で儀式に臨み、神道の作法に則って厳かに執行されます。
+      </p>
+      <div class="who-thumbs">
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="主催者・神職-1">
+          <img src="image/10.jpg" alt="主催者・神職-1">
+        </a>
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="主催者・神職-2">
+          <img src="image/7.jpg" alt="主催者・神職-2">
+        </a>
+      </div>
+    </div>
+
+    <div class="card roomy">
+      <h3>皇族・天皇（宮中祭祀の場合）</h3>
+      <p>
+        宮中では天皇陛下自らが「神嘉殿」にて新穀を神に供え、同じものを「御親ら」召し上がることで、
+        神人共食の形式をとる重要な儀式です。これは古代より続く「国家祭祀」の形式の一つであり、
+        日本の統治と農耕の精神的結びつきを象徴しています。
+      </p>
+      <div class="who-thumbs">
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="皇族・天皇-1">
+          <img src="image/8.jpg" alt="皇族・天皇-1">
+        </a>
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="皇族・天皇-2">
+          <img src="image/9.jpg" alt="皇族・天皇-2">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 下排：巫女・楽人 / 地域住民・氏子・来賓 -->
+  <div class="grid-2" style="margin-top:24px;">
+    <div class="card roomy">
+      <h3>巫女・楽人</h3>
+      <p>
+        巫女は、神楽舞（かぐらまい）を奉納し、神への祈りや感謝を身体表現で伝えます。
+        また、雅楽を奏でる楽人たちは、儀式の厳かさを音楽によって支える重要な役割を担っています。
+      </p>
+      <div class="who-thumbs">
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="巫女・楽人-1">
+          <img src="image/19.jpg" alt="巫女・楽人-1">
+        </a>
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="巫女・楽人-2">
+          <img src="image/11.jpg" alt="巫女・楽人-2">
+        </a>
+      </div>
+    </div>
+
+    <div class="card roomy">
+      <h3>地域住民・氏子・来賓</h3>
+      <p>
+        地元の氏子や参列者も新嘗祭に深く関わります。前日の準備や供物の献納、
+        神輿の担ぎ手、巫女の補助、地域の太鼓隊など、多様な形で祭礼に参加します。
+        来賓として地元自治体の代表などが招かれる場合もあります。
+      </p>
+      <div class="who-thumbs">
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="地域住民・氏子・来賓-1">
+          <img src="image/5.jpg" alt="地域住民・氏子・来賓-1">
+        </a>
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="地域住民・氏子・来賓-2">
+          <img src="image/18.jpg" alt="地域住民・氏子・来賓-2">
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- 最后一排：記録者・協力者 / まとめ -->
+  <div class="grid-2" style="margin-top:24px;">
+    <div class="card roomy">
+      <h3>記録者・協力者</h3>
+      <p>近年では、写真家、映像制作者、文化研究者などが記録チームとして参加し、
+        デジタルアーカイブ用の記録を行います。これにより、後世に伝えるための重要な一次資料が整備されます。
+        また、文化財保護委員会や大学、地域団体との連携も増えています。
+      </p>
+      <div class="who-thumbs">
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="地域住民・氏子・来賓-1">
+          <img src="image/13.jpg" alt="地域住民・氏子・来賓-1">
+        </a>
+        <a class="who-thumb" href="#" data-full="image/6.jpg" aria-label="地域住民・氏子・来賓-2">
+          <img src="image/12.jpg" alt="地域住民・氏子・来賓-2">
+        </a>
+      </div>
+    </div>
+
+    <div class="card roomy">
+      <h3>まとめ</h3>
+      <p style="text-align:center;">
+        新嘗祭は単なる宗教儀礼ではなく、神と人、そして地域社会の絆を深める共同体的な営みです。
+        多様な関係者が協力しながら支えることで、伝統が現代に継承され、未来へと受け継がれていくのです。
+      </p>
+    </div>
+    
+  </div>
+</section>
+
+
+
+
+<section id="when" class="container reveal">
+  <h2 class="section-title">開催時期・時間・準備期間（When）</h2>
+
+  <p>
+    新嘗祭（にいなめさい）は、例年11月23日（勤労感謝の日）を中心に、
+    全国各地の神社や宮中で執り行われます。
+    宮中祭祀では、この日に天皇陛下が「神嘉殿（しんかでん）」にて、
+    収穫された新穀を天照大神などの神々に捧げ、感謝の意を表します。
+  </p>
+
+  <p>
+    一方、各地域の神社では、11月中旬〜下旬にかけて開催されることが多く、
+    日程や時間帯は地域の慣習に応じて異なります。
+    昼間に実施される例もあれば、夕方から夜間にかけて神事が行われる場合もあります。
+  </p>
+
+  <!-- 上：左图 + 右视频（无卡片背景） -->
+  <div class="grid-2" style="margin-bottom:24px;">
+    <!-- 左列：图片 -->
+    <div>
+      <a class="when-thumb" href="#" data-full="image/15.jpg" aria-label="When-Image">
+        <img src="image/15.jpg" alt="新嘗祭のイメージ">
+      </a>
+      <p class="media-caption">2024式次第</p>
+    </div>
+  
+    <!-- 右列：视频（把日期放到这个 div 里面） -->
+    <div>
+      <div class="video-16x9">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/3hX7Oj_DqGI"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <!-- ✅ 这里紧跟在视频容器后面 -->
+      <p class="media-caption">2024年11月23日</p>
+    </div>
+  </div>
+  
+
+
+  <div class="card" style="padding:20px; margin-top:24px;">
+    <h3>準備期間</h3>
+    <p>新嘗祭の準備は、通常1ヶ月以上前から始まります。以下のような作業が段階的に進められます：</p>
+    <ul>
+      <li>新穀（稲・米）の収穫・精米</li>
+      <li>神具や供物の準備（酒、野菜、果物など）</li>
+      <li>祭壇の設営、神殿の清掃</li>
+      <li>祝詞の準備・読み合わせ、神職や巫女の稽古</li>
+      <li>地元住民による支援体制の構築（神輿、太鼓など）</li>
+    </ul>
+  </div>
+
+  <div class="card" style="padding:20px; margin-top:24px;">
+    <h3>神事の時間構成（例）</h3>
+    <p>地域によって異なりますが、一般的な新嘗祭の当日の流れは次の通りです：</p>
+    <ul>
+      <li>17:00～：祭場清祓、火入れ式</li>
+      <li>18:00～：新穀奉納、祝詞奏上、神楽奉納</li>
+      <li>19:00～：地域住民の参拝・直会（なおらい）</li>
+    </ul>
+    <p>※神社によっては昼間開催や、翌日まで続く例もあります。</p>
+  </div>
+
+  <div class="card " style="padding:20px; margin-top:24px;">
+    <h3>記録対象としての「時間」</h3>
+    <p>
+      デジタルアーカイブにおいては、祭の開催年・日時・所要時間を正確に記録することが求められます。
+      また、式次第や当日の進行表をあわせて保存することで、
+      年ごとの変化や地域差を比較研究する際の基礎資料となります。
+    </p>
+  </div>
+</section>
+
+<section id="where" class="container reveal">
+  <h2 class="section-title">祭場の配置・空間構成（Where）</h2>
+
+  <p>
+    新嘗祭の神事は、神社本殿・拝殿・境内・仮設舞台など、神聖な空間の中で厳粛に行われます。
+    空間配置は、神職の所作や儀式の流れに沿って緻密に設計され、参加者や参拝者の動線も考慮されています。
+  </p>
+
+  <div class="card" style="padding:20px; margin-top:24px;">
+    <h3>主な構成空間</h3>
+    <ul>
+      <li><strong>本殿（ほんでん）：</strong>神霊が宿る神聖な場所。祭りの中心となる。</li>
+      <li><strong>拝殿（はいでん）：</strong>神職が祝詞を奏上し、神饌を奉納する儀式の場。</li>
+      <li><strong>神楽殿（かぐらでん）：</strong>神楽や舞楽が奉納される舞台。仮設の場合もある。</li>
+      <li><strong>祭壇（さいだん）：</strong>新穀、日本酒、海の幸・山の幸などの供物が整然と並ぶ。</li>
+      <li><strong>斎場・清め場：</strong>神職や供物を清める場。祭前の儀式に使用。</li>
+      <li><strong>参道・境内：</strong>参列者や一般来訪者の動線。露店・灯籠・案内所などが設けられる。</li>
+    </ul>
+  </div>
+
+  <div class="card" style="padding:20px; margin-top:24px;">
+    <h3>空間の意味</h3>
+    <p>
+      新嘗祭の祭場は、現世（人間界）と神域（神々の世界）をつなぐ「結界」としての機能を持ちます。
+      本殿を中心とし、段階的に聖性が変化する空間設計によって、神との一体感を感じられる構造となっています。
+      特に「神職の動線」や「供物の位置」「神前と参拝者の距離感」は、空間デザインの核心要素です。
+    </p>
+  </div>
+
+  <div class="card" style="padding:20px; margin-top:24px;">
+    <h3>記録の対象としての空間構成</h3>
+    <p>デジタルアーカイブにおいては、以下の空間情報を詳細に記録・保存することが推奨されます：</p>
+    <ul>
+      <li>神事が行われた場所（本殿・拝殿・境内の区別）</li>
+      <li>供物や神具の配置図・舞台の設置位置</li>
+      <li>舞の演目場所と動線</li>
+      <li>照明・灯籠・装飾などの配置</li>
+      <li>参拝者の動線・座席・結界の位置</li>
+      <li>全体写真／動画による俯瞰構図の記録</li>
+    </ul>
+    <p>
+      これらの空間構成を3Dスキャン、ドローン撮影、図面データ化などで記録することで、
+      儀式の復元や後世の比較研究、災害復旧時の再建など、多角的な活用が可能になります。
+    </p>
+  </div>
+
+    <!-- ===== 祭の意義と信仰背景（Why） ===== -->
+    <section id="why" class="container reveal">
+      <h2 class="section-title">祭の意味・信仰背景（Why）</h2>
+      <p>
+        新嘗祭（にいなめさい）は、五穀豊穣に感謝し、新たに収穫された穀物を神に捧げる
+        日本最古の農耕儀礼の一つです。神道の信仰体系に基づき、
+        「自然と共に生きること」や「神々への感謝」を表す重要な儀式であり、
+        国家・地域・個人が一体となる精神的な営みでもあります。
+      </p>
+    
+      <!-- ✅ 四个卡片并排 -->
+      <div class="grid-4" style="margin-top:24px;">
+        <div class="card" style="padding:20px;">
+          <h3>神への感謝と共生の精神</h3>
+          <p>
+            日本の神道では、山・海・風・稲など、自然界すべてに神が宿るとされ、
+            農作物の実りは神々の御加護によるものと捉えられています。
+            新嘗祭では、その年の収穫物（新穀）をまず神に捧げ、
+            人は神と共に食することで、自然と神とのつながりを再確認します。
+            これは「神人共食（しんじんきょうしょく）」の思想を体現するものであり、
+            日本文化の根幹をなしています。
+          </p>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>国家儀礼としての意味</h3>
+          <p>
+            宮中における新嘗祭は、天皇自らが新穀を捧げ、自らも食するという国家的な祭祀であり、
+            「農耕神事」と「国の安寧」を祈る政治的・宗教的な行事です。
+            天皇は「稲の祭司」としての役割を担い、民の暮らしと国家の繁栄を願う存在とされています。
+          </p>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>地域社会とのつながり</h3>
+          <p>
+            地方の神社では、地域住民によって新嘗祭が支えられ、共同体の絆を再確認する機会ともなります。
+            田植えから収穫、供物の準備までを地域で分担することで、
+            祭は単なる神事にとどまらず、文化と生活が融合した共同体的儀礼として機能します。
+          </p>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>文化遺産としての意義</h3>
+          <p>
+            グローバル化が進む現代において、無形文化財としての新嘗祭の価値はますます高まっています。
+            地域アイデンティティや民族的精神の源泉であり、
+            ユネスコも無形文化遺産の保護を国際的に推進しています。
+            一度失われれば二度と復元できない「精神文化」の象徴として、
+            新嘗祭の継承は社会的にも重要な課題です。
+          </p>
+        </div>
+      </div>
+    
+      <div class="card" style="padding:20px; margin-top:24px;">
+        <h3>デジタルアーカイブによる継承の可能性</h3>
+        <p>
+          新嘗祭の意味や信仰を次世代に正確に伝えるため、
+          儀式の映像記録や祝詞の文書化、関係者の証言録音など、
+          多角的なアーカイブが重要視されています。
+          デジタル記録は教育・研究・観光に活用されるだけでなく、
+          「何のためにこの祭が存在するのか」という本質的価値を未来に残す手段ともなります。
+        </p>
+      </div>
+    </section>
+    
+    <!-- ===== 儀式と記録方法（How） ===== -->
+    <section id="how" class="container reveal">
+      <h2 class="section-title">儀式の流れ・道具・服装・音楽（How）</h2>
+    
+      <div class="card" style="padding:20px;">
+        <h3>儀式の主な流れ（神社・地方の例）</h3>
+        <ul>
+          <li>祭場の清め（清祓）：神職が塩や榊を使って場を浄化</li>
+          <li>神職の入場：狩衣を着た神職が祭場へ参進</li>
+          <li>修祓：祭員全員と供物を清める</li>
+          <li>祝詞奏上：その年の収穫に感謝する詞を神前で読み上げる</li>
+          <li>神饌奉納：新穀・酒・山海の幸を祭壇に供える</li>
+          <li>舞楽・神楽奉納：巫女による神楽舞や雅楽の演奏</li>
+          <li>玉串奉奠：玉串を捧げて祈念</li>
+          <li>直会（なおらい）：参列者が神饌を分かち合う共食</li>
+        </ul>
+      </div>
+    
+      <!-- ✅ 四个卡片并排 -->
+      <div class="grid-4" style="margin-top:24px;">
+        <div class="card" style="padding:20px;">
+          <h3>使用される道具・神具</h3>
+          <ul>
+            <li>神饌：新米・酒・野菜・海産物などの供物</li>
+            <li>祭器具：瓶子（へいし）、三方、榊立、灯明など</li>
+            <li>祝詞（のりと）：神へ捧げる正式な文言</li>
+          </ul>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>服装と装束</h3>
+          <ul>
+            <li><strong>神職：</strong>狩衣、浄衣、袴、冠など</li>
+            <li><strong>巫女：</strong>白衣・緋袴に緑の襷、鈴を持って舞う</li>
+            <li><strong>楽人：</strong>装束を着用し、笙・篳篥・太鼓などを演奏</li>
+          </ul>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>音楽と舞の役割</h3>
+          <p>
+            神楽や雅楽は、神々をもてなすための重要な文化表現です。
+            特に巫女舞は「言葉にできない祈り」を身体で表す神聖な舞とされ、
+            古代より続く無言のコミュニケーションのひとつと位置づけられます。
+          </p>
+        </div>
+    
+        <div class="card" style="padding:20px;">
+          <h3>記録方法と保存</h3>
+          <p>
+            デジタルアーカイブでは、儀式の映像・音声・文書・道具配置・参加者の動線などを総合的に記録します。
+            写真・動画・音声・祝詞の文字データを併用し、後世への正確な継承を可能にします。
+          </p>
+        </div>
+      </div>
+    </section>
+    
+
+
+    <!-- ===== 経済・運営（How much） ===== -->
+    <section id="howmuch" class="container reveal">
+      <h2 class="section-title">経済・運営（How much）</h2>
+         <div class="card" style="padding:20px; margin-top:24px;">
+        <h3>資金と費用について</h3>
+        <p>
+          新嘗祭の開催に必要な資金は、特別な協賛や補助金ではなく、日常的に神社に寄せられる収入から捻出されます。
+          主な財源は次のとおりです。
+        </p>
+        <ul>
+          <li>通常の御祈祷料</li>
+          <li>参拝者からの賽銭</li>
+          <li>出張祭典の謝礼</li>
+          <li>結婚式・葬儀など各種儀式に伴う社入金</li>
+        </ul>
+      </div>
+    
+      <!-- 🟣 ここから左右並列レイアウト -->
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="card roomy">
+          <h3>運営の特徴</h3>
+          <p>
+            新嘗祭は神事中心の厳粛な祭典で、特別な仮設設備や派手な演出を必要としません。
+            普段から備わる神社施設で滞りなく斎行され、参列者も基本的には氏子総代会に限られるため、
+            必要経費はごく限られています。観光目的の大規模行事と比べると、
+            費目や支出規模が少なく、質素で効率的なのが特徴です。
+          </p>
+        </div>
+    
+        <div class="card roomy">
+          <h3>総費用の目安</h3>
+          <p>
+            全体として、新嘗祭にかかる費用の総額はおよそ20万円前後。
+            神社の年間行事の中でも比較的負担の小さい祭祀に位置付けられます。
+            限られた資金の中で神事を維持し、古来の伝統を継承している点に、
+            新嘗祭の文化的意義と神社運営の工夫が表れています。
+          </p>
+        </div>
+      </div>
+    </section>
+    
+
+  </main>
+
+  <footer class="container">
+    <div class="footer-links">
+      <!-- お問合せ（假链接） -->
+      <a href="javascript:void(0)">お問合せ</a>
+      <!-- 取材内容（采访内容） -->
+      <a href="#interview">取材内容</a>
+      <!-- このサイトについて（关于本站） -->
+      <a href="#about">このサイトについて</a>
+    </div>
+    <small>© 2025 香椎宮 新嘗祭 デジタルアーカイブ</small>
+  </footer>
+  
+
+  <!-- ===== モバイル下部ナビ（主要項目ショートカット） ===== -->
+<div class="bottom-nav" aria-hidden="false">
+  <div class="wrap">
+    <a href="#what">What</a>
+    <a href="#who">Who</a>
+    <a href="#when">When</a>
+    <a href="#where">Where</a>
+    <a href="#why">Why</a>
+    <a href="#how">How</a>
+    <a href="#howmuch">How much</a>
+  </div>
+</div>
+
+  <!-- ===== JS ===== -->
+  <script>
+    // モバイルドロワー
+    function toggleDrawer(force){
+      const el = document.getElementById('drawer');
+      const open = force!==undefined ? force : !el.classList.contains('open');
+      el.classList.toggle('open', open);
+      el.setAttribute('aria-hidden', String(!open));
+    }
+
+    // スクロール表示アニメーション
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); })
+    }, {threshold: .15});
+    document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+
+    // 簡易ライトボックス
+    const dlg = document.getElementById('lightbox');
+    const img = document.getElementById('lb-img');
+    document.querySelectorAll('.thumb').forEach(t=>{
+      t.addEventListener('click', (e)=>{
+        e.preventDefault();
+        img.src = t.dataset.img;
+        if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+      });
+    });
+    function closeLightbox(){ dlg.close(); }
+
+    // アンカー遷移をスムーズに
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const id = a.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+  <script>
+    // What 部分：缩略图 -> LightBox
+    (function(){
+      const dlg = document.getElementById('lb-what');
+      const img = document.getElementById('lb-what-img');
+      document.querySelectorAll('.what-thumb').forEach(a=>{
+        a.addEventListener('click', (e)=>{
+          e.preventDefault();
+          const full = a.getAttribute('data-full');
+          if(full){
+            img.src = full;
+            if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+          }
+        });
+      });
+    })();
+  </script>
+
+<script>
+  // Who 部分：缩略图 -> 复用极简 LightBox
+  (function(){
+    const dlg = document.getElementById('lb-what');     // 复用已有的 barebox
+    const img = document.getElementById('lb-what-img'); // 复用已有的大图容器
+    document.querySelectorAll('.who-thumb').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const full = a.getAttribute('data-full');
+        if(full){
+          img.src = full;
+          if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+        }
+      });
+    });
+  })();
+</script>
+<script>
+  // When 部分：缩略图 -> 复用极简 LightBox
+  (function(){
+    const dlg = document.getElementById('lb-what');     // 复用已有的 barebox
+    const img = document.getElementById('lb-what-img'); // 复用已有的大图容器
+    document.querySelectorAll('.when-thumb').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const full = a.getAttribute('data-full');
+        if(full){
+          img.src = full;
+          if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+        }
+      });
+    });
+  })();
+</script>
+
+  
+</body>
+</html>
