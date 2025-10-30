@@ -64,7 +64,7 @@ nav a:hover{background:#f4f4f5}
   position: absolute;
   inset: 0;
   /* ✅ 正确路径写法，图片与 index.html 同级目录下的 image 文件夹内 */
-  background: url('image/6.JPG') center/cover no-repeat;
+  background: url('image/6.jpg') center/cover no-repeat;
   filter: brightness(0.65);
 }
 
