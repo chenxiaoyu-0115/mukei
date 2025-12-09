@@ -237,29 +237,32 @@
     昼間に実施される例もあれば、夕方から夜間にかけて神事が行われる場合もあります。
   </p>
 
-  <!-- 上：左图 + 右视频（无卡片背景） -->
   <div class="grid-2" style="margin-bottom:24px;">
+
     <!-- 左列：图片 -->
     <div>
-      <a class="when-thumb" href="#" data-full="image/15.jpg" aria-label="When-Image">
+      <a class="when-thumb" href="#" data-full="image/15.jpg">
         <img src="image/15.jpg" alt="新嘗祭のイメージ">
       </a>
       <p class="media-caption">2024式次第</p>
     </div>
   
-    <!-- 右列：视频（把日期放到这个 div 里面） -->
+    <!-- 右列：YouTube 视频 + 日期（必须同一个 div） -->
     <div>
       <div class="video-16x9">
-        <video controls>
-          <source src="video/kashii_niiname2024.mp4" type="video/mp4">
-          お使いのブラウザは動画を再生できません。
-        </video>
+        <iframe 
+          src="https://www.youtube-nocookie.com/embed/3hX7Oj_DqGI"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          allowfullscreen>
+        </iframe>
       </div>
-      <!-- 日期放在这里（视频下面，同一个父div里） -->
       <p class="media-caption">2024年11月23日</p>
     </div>
-    
+  
   </div>
+  
   
 
 
@@ -476,6 +479,11 @@
           新嘗祭の開催に必要な資金は、特別な協賛や補助金ではなく、日常的に神社に寄せられる収入から捻出されます。
           主な財源は次のとおりです。
         </p>
+        <p class="source-note">
+          ※本節の内容（資金構造・運営費用の実態）は、香椎宮にて神社全体の管理および年間祭事の運営を担当されている
+          <strong>木下様への聞き取り（2024年11月／現地取材）</strong>に基づく。
+        </p>
+        
         <ul>
           <li>通常の御祈祷料</li>
           <li>参拝者からの賽銭</li>
@@ -508,6 +516,74 @@
       </div>
     </section>
     
+<!-- ===== このサイトについて（About） ===== -->
+<!-- ===== このサイトについて（About） ===== -->
+<section id="about" class="container reveal" style="margin-top:60px;">
+  <div class="card" style="padding:24px;">
+    <h2 class="section-title">このサイトについて</h2>
+
+    <p>
+      本サイトは、九州産業大学大学院 芸術研究科 修士2年に在籍する
+      私（陳 肖雨）が制作した、地域祭礼のデジタルアーカイブ作品です。
+      専攻は「芸術学・造形表現専攻（アート表現分野）」であり、
+      芸術的観点とウェブ技術を組み合わせ、地域文化の可視化と記録保存を目的として構築しています。
+    </p>
+
+    <p>
+      本プロジェクトの目的は、地域で受け継がれてきた祭礼を
+      <strong>データ化し、非物質文化遺産としてアーカイブすること</strong> です。
+      写真・映像・音声・現地調査・インタビューを通して、
+      儀式の流れ、祭場構成、関係者の役割、祭礼の意味などを整理し、
+      誰もが文化の多様性に触れられるよう公開しています。
+    </p>
+
+    <p>
+      デジタルアーカイブ化により、地域や世代を超えて文化を共有し、
+      後世の研究・教育・継承に役立つ資料として機能することを目指しています。
+    </p>
+
+    <h3 style="margin-top:20px;">制作した3つのウェブサイト</h3>
+    <ul>
+      <li>
+        <strong>① 新嘗祭デジタルアーカイブ（香椎宮）</strong><br>
+        （ローカル制作版：file:///…/新嘗祭/index.html）<br>
+        現地調査・写真・動画・インタビューに基づき、新嘗祭の構造と文化的意義を体系化。
+      </li>
+
+      <li style="margin-top:10px;">
+        <strong>② 藤まつりデジタルアーカイブ（武蔵寺）</strong><br>
+        <a href="https://chenxiaoyu-0115.github.io/fuke-fuji/" target="_blank">
+          https://chenxiaoyu-0115.github.io/fuke-fuji/
+        </a><br>
+        5W2H分類に沿って祭礼情報を整理し、視覚的・体系的なアーカイブとして公開。
+      </li>
+
+      <li style="margin-top:10px;">
+        <strong>③ デジタルアーカイブ共通テンプレート</strong><br>
+        <a href="https://chenxiaoyu-0115.github.io/template/" target="_blank">
+          https://chenxiaoyu-0115.github.io/template/
+        </a><br>
+        他の祭りの記録にも再利用できるよう設計した共通レイアウト。
+      </li>
+    </ul>
+
+    <p>
+      これらのウェブサイトはすべて私自身が企画・構成・撮影・編集・実装を行い、
+      HTML / CSS / JavaScript を用いて制作しました。
+    </p>
+
+    <p>
+      また、一部の内容（祭場構成・運営情報・祭礼の詳細など）は、
+      香椎宮の神職であり、神社運営全般を担当されている
+      <strong>木下様への聞き取り調査（2024年11月）</strong> に基づいて記載しています。
+    </p>
+
+    <p>
+      本サイトが、地域文化の魅力や無形文化遺産の価値を理解するきっかけとなり、
+      文化の多様性を未来へ伝える一助となれば幸いです。
+    </p>
+  </div>
+</section>
 
   </main>
 

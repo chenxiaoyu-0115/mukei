@@ -506,3 +506,9 @@ dialog.barebox img {
   height: 100%;
   object-fit: cover; /* 让画面铺满，不会变形得太奇怪 */
 }
+.source-note {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 10px;
+  line-height: 1.6;
+}
